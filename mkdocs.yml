@@ -50,9 +50,6 @@ extra:
       link: https://github.com/papasociallogin
     - icon: fontawesome/brands/facebook
       link: https://facebook.com/papasociallogin
-  analytics:
-    provider: google
-    property: G-XXXXXXXXXX
 
 nav:
   - Home: index.md
