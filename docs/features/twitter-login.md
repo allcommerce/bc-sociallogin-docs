@@ -1,6 +1,11 @@
-# X/Twitter Login
+---
+seo_title: "Sign in with X (Twitter) – Social Login for BigCommerce | Papa Social Login"
+description: "Add a Sign in with X (Twitter) button to your BigCommerce store with the Papa Social Login app: setup, requirements and troubleshooting for X login."
+---
 
-Allow customers to login to your BigCommerce store using their X (Twitter) accounts.
+# Sign in with X (Twitter) – Social Login for BigCommerce
+
+Add a **Sign in with X** (formerly Twitter) button to the login and registration pages of your BigCommerce store with the Papa Social Login app, so customers can log in with their X account instead of creating a new password.
 
 ## Overview
 

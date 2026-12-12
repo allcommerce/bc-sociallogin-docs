@@ -6,6 +6,7 @@ use_directory_urls: true
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   features:
     - navigation.tabs
@@ -63,7 +64,7 @@ nav:
     - Features Overview: features.md
     - Google Login: features/google-login.md
     - Facebook Login: features/facebook-login.md
-    - X/Twitter Login: features/twitter-login.md
+    - Sign in with X (Twitter): features/twitter-login.md
     - OTP Email Login: features/otp-login.md
   - Management:
     - Dashboard: management/dashboard.md

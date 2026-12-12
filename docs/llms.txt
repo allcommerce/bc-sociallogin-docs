@@ -1,0 +1,30 @@
+# Papa Social Login for BigCommerce - User Guide
+
+> Papa Social Login is a BigCommerce app by PapaThemes that adds Sign in with Google, Facebook, X (Twitter) and one-time-passcode (OTP) email login to BigCommerce storefronts. Papa Social Login is a comprehensive social authentication solution for BigCommerce stores. It allows your customers to login easily using their Google, Facebook accounts, or passwordless Email OTP instead of creating an
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/social-login-otp-login-app-for-bigcommerce/
+
+## Documentation
+
+- [Papa Social Login](https://docs.sociallogin.papathemes.com/): Papa Social Login is a comprehensive social authentication solution for BigCommerce stores. It allows your customers to login easily using their Google, Facebook accounts, or passwordless Email OTP in
+- [Billing & Plans](https://docs.sociallogin.papathemes.com/billing/): Papa Social Login is available for $19/month with a 7-day free trial.
+- [Configuration](https://docs.sociallogin.papathemes.com/configuration/): This guide covers the basic configuration of Papa Social Login for your BigCommerce store.
+- [FAQ](https://docs.sociallogin.papathemes.com/faq/): Common questions about Papa Social Login and BigCommerce.
+- [Features Overview](https://docs.sociallogin.papathemes.com/features/): Papa Social Login provides multiple login options to optimize the customer experience on your BigCommerce store.
+- [Quick Start Guide](https://docs.sociallogin.papathemes.com/getting-started/): Welcome to Papa Social Login! This guide will help you set up and use the application within 10 minutes.
+- [Installation](https://docs.sociallogin.papathemes.com/installation/): This document provides detailed installation instructions for Papa Social Login for special cases and manual installation.
+- [Contact Support](https://docs.sociallogin.papathemes.com/support/): We are always ready to help you use Papa Social Login most effectively.
+- [Troubleshooting](https://docs.sociallogin.papathemes.com/troubleshooting/): Common solutions for Papa Social Login issues.
+- [API Reference](https://docs.sociallogin.papathemes.com/advanced/api-reference/): Papa Social Login provides REST API for advanced integration and automation.
+- [Customization](https://docs.sociallogin.papathemes.com/advanced/customization/): Papa Social Login allows interface customization to match your store's brand and theme.
+- [Security](https://docs.sociallogin.papathemes.com/advanced/security/): Papa Social Login implements multiple layers of security to protect customer data and store information.
+- [Facebook Login](https://docs.sociallogin.papathemes.com/features/facebook-login/): Allow customers to login to your BigCommerce store using their Facebook accounts.
+- [Google Login](https://docs.sociallogin.papathemes.com/features/google-login/): Allow customers to login to your BigCommerce store using their Google/Gmail accounts.
+- [OTP Email Login](https://docs.sociallogin.papathemes.com/features/otp-login/): Allow customers to login to your BigCommerce store using passwordless email verification codes.
+- [Sign in with X (Twitter) – Social Login for BigCommerce](https://docs.sociallogin.papathemes.com/features/twitter-login/): Add a Sign in with X (formerly Twitter) button to the login and registration pages of a BigCommerce store with the Papa Social Login app.
+- [Dashboard](https://docs.sociallogin.papathemes.com/management/dashboard/): Papa Social Login dashboard provides an intuitive and user-friendly management interface for monitoring and configuring the application.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
